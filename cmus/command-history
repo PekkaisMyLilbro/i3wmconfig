@@ -1,0 +1,37 @@
+add Music/
+clear
+update Music/
+update
+set altformat_trackwin= %f%= %d 
+add playlist
+add ~/Music
+add 
+set format_trackwin="%f"
+set format_playlist="%f"
+:set format_playlist="%f"
+clear 
+pl-rename Charlie-inferno-covers
+pl-create Charlie inferno:covers
+set output_plugin=pulse
+quit
+set output_plugin=ao
+:set output_plugin=ao
+rename
+fset mp3=filename="*.mp3"
+set mixer.alsa.device=default
+set dsp.alsa.device=default
+set output_plugin=alsa
+add /home/vorsmel/Desktop/Music/
+pause
+help
+add /home/vorsmel/Desktop/Music/Charlieinferno_covers/
+add /home/vorsmel/Desktop/Music
+name
+add /home/vorsmel/Desktop/Music/Charlieinferno_covers
+add /home/vorsmel/Desktop
+add /home/vorsmel/Music/Charlieinferno_covers
+add /home/vorsmel/Music/Chonny_Jash_-_CHONNY_S_INFERNO.mp3
+add /home/vorsmel/Music
+delete
+add /home/vorsmel/Downloads/Chonny_Jash_-_CHONNY_S_INFERNO.mp3
+add
